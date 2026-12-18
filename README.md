@@ -93,4 +93,4 @@ This project is licensed under the [MIT](./LICENSE) License.
 - 📖 Read the [Docs](https://docs.gemwallet.com/)
 - 🐦 Follow us on [X](https://x.com/gemwallet)
 
-Made with ❤️ by the Gem Wallet community.
+Made with ❤️ by the Gem Wallet community & Good Earth Enterprise.
